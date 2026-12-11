@@ -1,0 +1,48 @@
+/* === SHOJIWM UNIFIED WINDOWCONTROLS (MD3E / LIQUID GLASS) === */
+headerbar button.titlebutton.minimize,
+headerbar button.titlebutton.maximize,
+headerbar button.titlebutton.close,
+.titlebar button.titlebutton.minimize,
+.titlebar button.titlebutton.maximize,
+.titlebar button.titlebutton.close {
+  min-width: 28px;
+  min-height: 28px;
+  padding: 0;
+  margin: 0 2px;
+  border-radius: 9999px;
+  background-color: transparent;
+  background-image: none;
+  box-shadow: none;
+  color: rgba(255, 255, 255, 0.82);
+  transition: background-color 140ms ease, border-radius 140ms ease, color 140ms ease;
+}
+
+headerbar button.titlebutton.minimize:hover,
+headerbar button.titlebutton.maximize:hover,
+.titlebar button.titlebutton.minimize:hover,
+.titlebar button.titlebutton.maximize:hover {
+  background-color: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+}
+
+headerbar button.titlebutton.minimize:active,
+headerbar button.titlebutton.maximize:active,
+.titlebar button.titlebutton.minimize:active,
+.titlebar button.titlebutton.maximize:active {
+  background-color: rgba(255, 255, 255, 0.22);
+  border-radius: 9px;
+  color: #ffffff;
+}
+
+headerbar button.titlebutton.close:hover,
+.titlebar button.titlebutton.close:hover {
+  background-color: rgba(229, 72, 77, 0.88);
+  color: #ffffff;
+}
+
+headerbar button.titlebutton.close:active,
+.titlebar button.titlebutton.close:active {
+  background-color: #d9383e;
+  border-radius: 9px;
+  color: #ffffff;
+}

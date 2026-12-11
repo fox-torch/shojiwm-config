@@ -1,0 +1,101 @@
+/* === SHOJIWM UNIFIED WINDOWCONTROLS (MD3E / LIQUID GLASS) === */
+windowcontrols {
+  border-spacing: 2px;
+}
+
+window headerbar windowcontrols > button:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque),
+window headerbar windowcontrols > button:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque).image-button,
+window headerbar windowcontrols > button:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque).minimize,
+window headerbar windowcontrols > button:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque).maximize,
+window headerbar windowcontrols > button:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque).close,
+window toolbarview > .top-bar headerbar windowcontrols > button:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque) {
+  min-width: 28px;
+  min-height: 28px;
+  padding: 0;
+  margin: 0 2px;
+  border-radius: 9999px;
+  background-color: transparent;
+  background-image: none;
+  box-shadow: none;
+  color: alpha(@window_fg_color, 0.82);
+  transition: background-color 140ms ease, border-radius 140ms ease, color 140ms ease;
+}
+
+window headerbar windowcontrols > button:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque) > image,
+window headerbar windowcontrols > button:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque).image-button > image,
+window headerbar windowcontrols > button:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque).minimize > image,
+window headerbar windowcontrols > button:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque).maximize > image,
+window headerbar windowcontrols > button:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque).close > image,
+window toolbarview > .top-bar headerbar windowcontrols > button.minimize:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque) > image,
+window toolbarview > .top-bar headerbar windowcontrols > button.maximize:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque) > image,
+window toolbarview > .top-bar headerbar windowcontrols > button.close:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque) > image {
+  min-width: 16px;
+  min-height: 16px;
+  padding: 6px;
+  margin: 0;
+  border-radius: 9999px;
+  background-color: transparent;
+  background-image: none;
+  box-shadow: none;
+  color: inherit;
+  -gtk-icon-size: 16px;
+}
+
+window headerbar windowcontrols > button:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque):backdrop,
+window headerbar windowcontrols > button:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque).minimize:backdrop,
+window headerbar windowcontrols > button:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque).maximize:backdrop,
+window headerbar windowcontrols > button:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque).close:backdrop {
+  color: alpha(@window_fg_color, 0.42);
+}
+
+window headerbar windowcontrols > button:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque):backdrop > image,
+window headerbar windowcontrols > button:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque).minimize:backdrop > image,
+window headerbar windowcontrols > button:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque).maximize:backdrop > image,
+window headerbar windowcontrols > button:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque).close:backdrop > image,
+window toolbarview > .top-bar headerbar windowcontrols > button.minimize:backdrop:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque) > image,
+window toolbarview > .top-bar headerbar windowcontrols > button.maximize:backdrop:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque) > image,
+window toolbarview > .top-bar headerbar windowcontrols > button.close:backdrop:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque) > image {
+  background-color: transparent;
+}
+
+window headerbar windowcontrols > button:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque).minimize:hover,
+window headerbar windowcontrols > button:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque).maximize:hover {
+  background-color: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+}
+
+window headerbar windowcontrols > button:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque).minimize:hover > image,
+window headerbar windowcontrols > button:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque).maximize:hover > image {
+  background-color: transparent;
+}
+
+window headerbar windowcontrols > button:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque).minimize:active,
+window headerbar windowcontrols > button:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque).maximize:active {
+  background-color: rgba(255, 255, 255, 0.22);
+  border-radius: 9px;
+  color: #ffffff;
+}
+
+window headerbar windowcontrols > button:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque).minimize:active > image,
+window headerbar windowcontrols > button:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque).maximize:active > image {
+  background-color: transparent;
+}
+
+window headerbar windowcontrols > button:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque).close:hover {
+  background-color: rgba(229, 72, 77, 0.88);
+  color: #ffffff;
+}
+
+window headerbar windowcontrols > button:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque).close:hover > image {
+  background-color: transparent;
+}
+
+window headerbar windowcontrols > button:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque).close:active {
+  background-color: #d9383e;
+  border-radius: 9px;
+  color: #ffffff;
+}
+
+window headerbar windowcontrols > button:not(.raised):not(.suggested-action):not(.destructive-action):not(.opaque).close:active > image {
+  background-color: transparent;
+}
